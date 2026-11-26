@@ -1,0 +1,28 @@
+{
+  "name": "servicio-autenticacion-sena",
+  "version": "1.0.0",
+  "description": "API de registro e inicio de sesión con Express y MongoDB para la evidencia GA7-220501096-AA5-EV01.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "sena",
+    "api",
+    "autenticacion",
+    "mongodb"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
